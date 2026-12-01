@@ -10,11 +10,13 @@ export default function Footer() {
         </p>
         <p>
           Content on this site is for informational purposes only. Automotive repair involves risk — always work safely and consult a qualified technician if you are unsure of any step. Viktor G Automotive assumes no liability for any vehicle damage, personal injury, or consequential loss resulting from use of this content.        </p>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-x-4 gap-y-2">
           <Link href="/privacy" className="hover:text-gray-300 transition-colors">Privacy Policy</Link>
           <Link href="/about" className="hover:text-gray-300 transition-colors">About</Link>
+          <a href="https://www.youtube.com/@Viktor_G_Automotive" target="_blank" rel="noopener noreferrer" className="hover:text-gray-300 transition-colors">YouTube</a>
+          <a href="mailto:business@viktorgautomotive.com" className="hover:text-gray-300 transition-colors">business@viktorgautomotive.com</a>
         </div>
-        <p>&copy; {new Date().getFullYear()} Viktor G Automotive. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} YOTALEX AUTOMOTIVE INC. (operating as Viktor G Automotive). All rights reserved.</p>
       </div>
     </footer>
   );

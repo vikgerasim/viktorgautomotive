@@ -131,6 +131,9 @@ export default function Header() {
           <Link href="/about" className="text-sm font-semibold tracking-widest uppercase text-gray-300 hover:text-white transition-colors">
             About
           </Link>
+          <a href="https://www.youtube.com/@Viktor_G_Automotive" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold tracking-widest uppercase text-gray-300 hover:text-white transition-colors">
+            YouTube
+          </a>
         </nav>
         <button
           className="md:hidden ml-auto text-white p-0"
@@ -168,10 +171,19 @@ export default function Header() {
           <Link
             href="/about"
             onClick={() => setMenuOpen(false)}
-            className="block px-6 py-3 text-sm font-semibold tracking-widest uppercase text-gray-300 hover:text-white hover:bg-gray-900 transition-colors"
+            className="block px-6 py-3 text-sm font-semibold tracking-widest uppercase text-gray-300 hover:text-white hover:bg-gray-900 transition-colors border-b border-gray-800"
           >
             About
           </Link>
+          <a
+            href="https://www.youtube.com/@Viktor_G_Automotive"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
+            className="block px-6 py-3 text-sm font-semibold tracking-widest uppercase text-gray-300 hover:text-white hover:bg-gray-900 transition-colors"
+          >
+            YouTube
+          </a>
         </div>
       )}
     </header>
